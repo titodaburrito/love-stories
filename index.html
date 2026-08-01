@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="description" content="Love Stories — a women-only space to share relationship experiences, ask for advice, and find support." />
+    <meta name="theme-color" content="#f6f4f6" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#17141c" media="(prefers-color-scheme: dark)" />
+    <!-- The relate ripple, as the tab icon. Inline so there is no extra request. -->
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23b0722c' stroke-width='1.8' stroke-linecap='round'%3E%3Ccircle cx='12' cy='12' r='2'/%3E%3Cpath d='M7.6 8.4a6 6 0 0 0 0 7.2M16.4 8.4a6 6 0 0 1 0 7.2M4.9 5.6a9.6 9.6 0 0 0 0 12.8M19.1 5.6a9.6 9.6 0 0 1 0 12.8'/%3E%3C/svg%3E"
+    />
+    <title>Love Stories</title>
+    <script>
+      // Apply stored theme before first paint so there is no flash of the wrong ground.
+      try {
+        var t = localStorage.getItem('ls.theme');
+        if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

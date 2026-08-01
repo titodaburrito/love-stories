@@ -1,0 +1,169 @@
+/* Love Stories — "Lamplight" design tokens.
+   Components must style through these variables only, never inside a media query,
+   so the viewer's explicit theme choice can override the OS preference in both directions. */
+
+:root {
+  /* ground: a faint mauve-grey, biased toward the accent rather than a neutral grey */
+  --ground: #f6f4f6;
+  --surface: #ffffff;
+  --surface-sunk: #efebf0;
+  --ink: #241f2b;
+  --ink-muted: #6b6175;
+  --ink-faint: #7d7288;
+  --hairline: #e4dee6;
+  --hairline-strong: #d3cad7;
+
+  /* lamplight amber — primary actions */
+  --accent: #b0722c;
+  --accent-text: #8f5a1e;
+  --accent-on: #ffffff;
+  --accent-soft: #f7edde;
+  --accent-edge: #e6cfae;
+
+  /* care — every support / crisis surface. A hand offered, never an alarm. */
+  --care: #3e7a72;
+  --care-text: #34675f;
+  --care-on: #ffffff;
+  --care-soft: #e4f0ec;
+  --care-edge: #bcdad2;
+
+  /* alert — reserved exclusively for report + destructive affordances */
+  --alert: #a8484a;
+  --alert-text: #97393b;
+  --alert-soft: #f8eaea;
+  --alert-edge: #e5c6c6;
+
+  --shadow-sheet: 0 -8px 40px rgba(36, 31, 43, 0.14);
+  --shadow-pop: 0 6px 28px rgba(36, 31, 43, 0.13);
+  --scrim: rgba(36, 31, 43, 0.42);
+
+  --font-display: 'Fraunces Variable', 'Fraunces', Georgia, serif;
+  --font-body: 'Karla', system-ui, -apple-system, sans-serif;
+  --font-util: 'IBM Plex Mono', ui-monospace, 'SF Mono', monospace;
+
+  --t-xs: 0.75rem;
+  --t-sm: 0.8125rem;
+  --t-base: 0.9375rem;
+  --t-md: 1.0625rem;
+  --t-lg: 1.25rem;
+  --t-xl: 1.5rem;
+  --t-2xl: 1.875rem;
+  --t-3xl: 2.5rem;
+
+  --s1: 4px;
+  --s2: 8px;
+  --s3: 12px;
+  --s4: 16px;
+  --s5: 24px;
+  --s6: 32px;
+  --s7: 48px;
+  --s8: 64px;
+
+  --r-sm: 7px;
+  --r-md: 12px;
+  --r-lg: 18px;
+  --r-pill: 999px;
+
+  --measure: 34rem;
+  --rail: 232px;
+  --ease: cubic-bezier(0.22, 0.9, 0.3, 1);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ground: #17141c;
+    --surface: #1f1b25;
+    --surface-sunk: #282230;
+    --ink: #ede8f0;
+    --ink-muted: #a399ad;
+    --ink-faint: #948b9e;
+    --hairline: #322b3a;
+    --hairline-strong: #423a4c;
+
+    --accent: #e0a45c;
+    --accent-text: #e8b579;
+    --accent-on: #241f2b;
+    --accent-soft: #2f2519;
+    --accent-edge: #4a3a22;
+
+    --care: #6bafa4;
+    --care-text: #85c2b8;
+    --care-on: #14201e;
+    --care-soft: #1b2a28;
+    --care-edge: #2c4642;
+
+    --alert: #d97a7c;
+    --alert-text: #e29597;
+    --alert-soft: #2e1e20;
+    --alert-edge: #4a3033;
+
+    --shadow-sheet: 0 -8px 44px rgba(0, 0, 0, 0.55);
+    --shadow-pop: 0 6px 30px rgba(0, 0, 0, 0.5);
+    --scrim: rgba(8, 6, 11, 0.62);
+  }
+}
+
+/* The viewer's explicit toggle must beat the OS preference in both directions. */
+:root[data-theme='light'] {
+  --ground: #f6f4f6;
+  --surface: #ffffff;
+  --surface-sunk: #efebf0;
+  --ink: #241f2b;
+  --ink-muted: #6b6175;
+  --ink-faint: #7d7288;
+  --hairline: #e4dee6;
+  --hairline-strong: #d3cad7;
+
+  --accent: #b0722c;
+  --accent-text: #8f5a1e;
+  --accent-on: #ffffff;
+  --accent-soft: #f7edde;
+  --accent-edge: #e6cfae;
+
+  --care: #3e7a72;
+  --care-text: #34675f;
+  --care-on: #ffffff;
+  --care-soft: #e4f0ec;
+  --care-edge: #bcdad2;
+
+  --alert: #a8484a;
+  --alert-text: #97393b;
+  --alert-soft: #f8eaea;
+  --alert-edge: #e5c6c6;
+
+  --shadow-sheet: 0 -8px 40px rgba(36, 31, 43, 0.14);
+  --shadow-pop: 0 6px 28px rgba(36, 31, 43, 0.13);
+  --scrim: rgba(36, 31, 43, 0.42);
+}
+
+:root[data-theme='dark'] {
+  --ground: #17141c;
+  --surface: #1f1b25;
+  --surface-sunk: #282230;
+  --ink: #ede8f0;
+  --ink-muted: #a399ad;
+  --ink-faint: #948b9e;
+  --hairline: #322b3a;
+  --hairline-strong: #423a4c;
+
+  --accent: #e0a45c;
+  --accent-text: #e8b579;
+  --accent-on: #241f2b;
+  --accent-soft: #2f2519;
+  --accent-edge: #4a3a22;
+
+  --care: #6bafa4;
+  --care-text: #85c2b8;
+  --care-on: #14201e;
+  --care-soft: #1b2a28;
+  --care-edge: #2c4642;
+
+  --alert: #d97a7c;
+  --alert-text: #e29597;
+  --alert-soft: #2e1e20;
+  --alert-edge: #4a3033;
+
+  --shadow-sheet: 0 -8px 44px rgba(0, 0, 0, 0.55);
+  --shadow-pop: 0 6px 30px rgba(0, 0, 0, 0.5);
+  --scrim: rgba(8, 6, 11, 0.62);
+}
